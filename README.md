@@ -21,6 +21,7 @@ Windows Update problems explained in plain English, then fixed. It reads why upd
   - **DISM /Online /Cleanup-Image /RestoreHealth** and **sfc /scannow**, with progress and a one-line verdict.
   - **Check for updates now** (UsoClient StartScan).
   - A **log** of every action and its result.
+- **Send feedback** from the sidebar: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **pxd standard:** dark pxd title bar, remembers its window, one copy at a time, installed and kept up to date by **[pxd Toolkit](https://github.com/pxdtek/pxdToolkit)**.
 
 | Update history | Fix: confirm each step |
